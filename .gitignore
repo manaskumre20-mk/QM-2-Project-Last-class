@@ -1,0 +1,32 @@
+# Mandatory project & local development exclusions
+NOTE.md
+NOTE_FROZEN*
+*.vrp
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+*.venv/
+
+# Python caches & logs
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Environment & secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# OS & local working directories
+.DS_Store
+screenshots/
+scratch/
+
+# Generated PDF / report files
+*.pdf
+reports/
